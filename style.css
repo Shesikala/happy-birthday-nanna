@@ -82,7 +82,7 @@ body::before{
 
     ),
 
-    url("Images/background.JPG");
+    url("background.JPG");
 
     background-size:cover;
 
