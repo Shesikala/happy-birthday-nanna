@@ -231,11 +231,10 @@ for(let i=1;i<=25;i++){
             <div class="photo-front">
 
                 <img
-                    src="Images/photo${i}.jpg"
-                    class="galleryPhoto"
-                    alt="Photo ${i}"
+                   src="photo${i}.jpg"
+                   class="galleryPhoto"
+                   alt="Photo ${i}"
                 >
-
             </div>
 
             <div class="photo-back">
@@ -351,10 +350,10 @@ for(let i=1;i<=9;i++){
                  playsinline
                 >
 
-                    <source
-                        src="videos/video${i}.mp4"
-                        type="video/mp4"
-                    >
+                  <source
+                      src="video${i}.mp4"
+                      type="video/mp4"
+                  >
 
                 </video>
 
@@ -786,9 +785,9 @@ document.addEventListener("keydown",(e)=>{
 
 for(let i=1;i<=25;i++){
 
-    const img=new Image();
+    const img=new image();
 
-    img.src=`Images/photo${i}.jpg`;
+    img.src=`images/photo${i}.jpg`;
 
 }
 
@@ -801,7 +800,7 @@ for(let i=1;i<=9;i++){
 
     const video=document.createElement("video");
 
-    video.src=`Videos/video${i}.mp4`;
+    video.src=`videos/video${i}.mp4`;
 
 }
 
@@ -857,7 +856,7 @@ window.addEventListener("load",()=>{
    VIDEO FULLSCREEN
 ========================================== */
 
-document.querySelectorAll(".memoryVideo").forEach(video=>{
+document.querySelectorAll(".memoryvideo").forEach(video=>{
 
     video.addEventListener("dblclick",(e)=>{
 
@@ -884,7 +883,7 @@ document.querySelectorAll(".memoryVideo").forEach(video=>{
    VIDEO ENDED
 ========================================== */
 
-document.querySelectorAll(".memoryVideo").forEach(video=>{
+document.querySelectorAll(".memoryvideo").forEach(video=>{
 
     video.addEventListener("ended",()=>{
 
